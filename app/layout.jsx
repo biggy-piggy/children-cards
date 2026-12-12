@@ -1,8 +1,11 @@
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 
+const appName = 'Карточки чудес';
+
 export const metadata = {
-  title: 'Карточки чудес',
+  title: appName,
+  appleWebApp: { title: appName },
   description: 'Яркие карточки для маленьких открытий',
 };
 

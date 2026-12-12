@@ -1,0 +1,28 @@
+{
+  "name": "Карточки чудес",
+  "short_name": "Карточки",
+  "lang": "ru",
+  "description": "Яркие карточки для маленьких открытий",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fcfaf4",
+  "theme_color": "#fbf8f1",
+  "icons": [
+    {
+      "src": "/icons/fox-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/fox-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/fox-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

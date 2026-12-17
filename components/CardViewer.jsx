@@ -1,6 +1,7 @@
 'use client';
 import Link from 'next/link';
 import { useCallback, useEffect, useEffectEvent, useRef, useState } from 'react';
+import Brand from './Brand';
 
 function shuffle(items) {
   const cards = [...items];
@@ -214,7 +215,7 @@ export default function CardViewer({ deck }) {
       }}
     >
       <header className="site-header">
-        <Link href="/" prefetch={false} className="brand"><span className="brand-mark">✳</span> карточки чудес</Link>
+        <Brand prefetch={false} />
         <Link className="header-link" href="/change-cards" prefetch={false}>← Все наборы</Link>
       </header>
       <div className="viewer-heading">

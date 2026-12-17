@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Brand from '../../components/Brand';
 import DeckLoading from '../../components/DeckLoading';
 import { getDecks } from '../../lib/decks';
 
@@ -7,7 +8,7 @@ export default function ChangeCards() {
   return (
     <main className="listing page-shell">
       <header className="site-header">
-        <Link href="/" className="brand"><span className="brand-mark">✳</span> карточки чудес</Link>
+        <Brand />
         <Link className="header-link" href="/">← На главную</Link>
       </header>
       <div className="listing-intro">
